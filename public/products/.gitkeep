@@ -1,0 +1,2 @@
+# Drop finalized product photography here (e.g. `caramel-corn.jpg`).
+# Then update `content/products.ts` `image` paths to point at `/products/<slug>.jpg`.

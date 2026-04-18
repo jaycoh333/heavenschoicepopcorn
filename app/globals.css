@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 99%;
+    --foreground: 213 53% 17%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 53% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 53% 17%;
+
+    --primary: 213 53% 17%;
+    --primary-foreground: 210 40% 99%;
+
+    --secondary: 206 82% 94%;
+    --secondary-foreground: 213 53% 17%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 213 20% 40%;
+
+    --accent: 42 60% 62%;
+    --accent-foreground: 213 53% 17%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 40% 99%;
+
+    --border: 213 30% 88%;
+    --input: 213 30% 88%;
+    --ring: 206 70% 62%;
+
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cloud text-navy font-sans antialiased;
+    font-feature-settings:
+      "ss01",
+      "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    @apply bg-gold/40 text-navy;
+  }
+
+  /* Hide Chrome autofill yellow */
+  input:-webkit-autofill,
+  textarea:-webkit-autofill {
+    -webkit-text-fill-color: #0f2a47;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
